@@ -1,0 +1,13 @@
+{
+  "name": "rupeepilot",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Local-first Indian personal finance and small-business cash-flow toolkit",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
